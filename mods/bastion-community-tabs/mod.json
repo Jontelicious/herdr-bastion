@@ -4,5 +4,6 @@
   "cloned_from": {
     "name": "tabs",
     "version": "0.1.12"
-  }
+  },
+  "notice": "Modified for Bastion Community Edition from Herdr's tabs mod (herdrdev/herdr-app v0.1.12, Apache-2.0, via Catppuccin for Herdr): the Desktop 0.1.21 tab model, shipped glyphs, local-only panel memory, and explicitly opened remote panels. SPDX-License-Identifier: Apache-2.0. Full attribution in the repository NOTICE."
 }

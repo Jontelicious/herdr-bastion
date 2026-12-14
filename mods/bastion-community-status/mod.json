@@ -4,5 +4,6 @@
   "cloned_from": {
     "name": "workspace-status",
     "version": "0.1.12"
-  }
+  },
+  "notice": "Modified for Bastion Community Edition from Herdr's workspace-status mod (herdrdev/herdr-app v0.1.12, Apache-2.0, via Catppuccin for Herdr): shipped glyphs, narrower labels, and truncation of machine and branch names on narrow windows. SPDX-License-Identifier: Apache-2.0. Full attribution in the repository NOTICE."
 }

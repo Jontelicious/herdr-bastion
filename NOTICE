@@ -52,16 +52,30 @@ private personal build of the same upstream files). Each mod.json records its
 upstream source as cloned_from (mod name and Herdr version). The JavaScript
 files carry their own modification notices.
 
-For the JSON themes and manifests, Herdr 0.1.21 documents no notice field in
-either format (re-checked on 2026-12-14 against v0.1.21's mod guide,
-defaults/AGENTS.md: mod.json documents place, size, overlay, focusable,
-palette, and link_handlers, and themes/<name>.json fixes the field set to
-background, foreground, selection, cursor, ansi, and colors). Whether the
-formats accept unknown fields was not verified,
-so no attribution fields were added to them; the layout carries its notice in
-the supported block-props mechanism described above. Whether the per-file
-entries and these notices suffice for Apache-2.0 section 4(b) for the theme
-and manifest JSON files remains an open question before publication.
+For the JSON themes and manifests, the Apache-2.0 section 4(b) question has
+been resolved against the Herdr Desktop v0.1.21 source (tag v0.1.21,
+src/settings.rs and src/mods.rs): the theme parser declares
+`deny_unknown_fields`, so a theme file cannot carry an in-file attribution
+field without breaking parsing; every mod.json reader tolerates unknown
+fields (the manifest hint deserializes without that attribute, the
+link-handler and overlay readers parse the file as generic JSON, and Herdr's
+own mod.clone command writes custom fields such as `cloned_from` into
+mod.json). Accordingly:
+
+  - each community mod.json carries an in-file "notice" property naming its
+    upstream source, version, licence identifier, and modifications;
+  - each theme file is accompanied by a REUSE Specification 3.3 style
+    `.license` companion file (themes/<name>.json.license) carrying SPDX
+    copyright and licence tags and a modification summary, since Herdr's
+    theme picker ignores non-.json entries in themes/;
+  - the layout file carries its notice inside the file, in the brand block's
+    supported props object described above.
+
+The upstream copyright notices above are reproduced from evidence verified
+against the pinned upstream sources; no additional copyright ownership is
+asserted by Bastion Community Edition. This is established attribution
+practice, not a definitive legal interpretation, and REUSE compliance has
+not been verified with the REUSE tool.
 
 Upstream licensing evidence was independently re-verified on 2026-12-14
 against the pinned sources: the Apache-2.0 LICENSE and NOTICE of Catppuccin

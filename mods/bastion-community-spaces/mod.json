@@ -4,5 +4,6 @@
   "cloned_from": {
     "name": "spaces",
     "version": "0.1.21"
-  }
+  },
+  "notice": "Modified for Bastion Community Edition from Herdr's spaces mod (herdrdev/herdr-app v0.1.21, Apache-2.0): workspace styles, local-only guarded Git inspection, native machine controls, and workspace reordering on user drag only. SPDX-License-Identifier: Apache-2.0. Full attribution in the repository NOTICE."
 }

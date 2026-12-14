@@ -1,0 +1,10 @@
+SPDX-FileCopyrightText: 2026 Jeffrey Horn (Catppuccin for Herdr, commit 01122d4ea579f4a63191911246d8b2929e609bd1)
+SPDX-FileCopyrightText: 2021 Catppuccin (palette v1.8.0, MIT; see LICENSES/Catppuccin-MIT.txt)
+SPDX-License-Identifier: Apache-2.0
+
+Modified for Bastion Community Edition from themes/catppuccin-latte.json of
+Catppuccin for Herdr (Apache-2.0): stronger text-role contrast, a dedicated
+blocked-pill fill role, and namespaced workspace-tint and Git-count colour
+roles. This companion file follows the REUSE Specification 3.3 convention for
+uncommentable files because Herdr Desktop 0.1.21's theme parser rejects
+unknown JSON fields. Full attribution and modification history: NOTICE.

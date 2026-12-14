@@ -4,5 +4,6 @@
   "cloned_from": {
     "name": "workspace-chrome",
     "version": "0.1.12"
-  }
+  },
+  "notice": "Modified for Bastion Community Edition from Herdr's workspace-chrome mod (herdrdev/herdr-app v0.1.12, Apache-2.0, via Catppuccin for Herdr): shield header, footer controls, and layout-specific rail width. SPDX-License-Identifier: Apache-2.0. Full attribution in the repository NOTICE."
 }
