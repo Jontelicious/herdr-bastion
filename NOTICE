@@ -1,0 +1,96 @@
+Bastion for Herdr — Community Edition
+
+LICENSE contains the Apache License, Version 2.0. The Bastion adaptations
+and original Community Edition shield are distributed under that license.
+
+Catppuccin for Herdr
+Copyright 2026 Jeffrey Horn
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+https://github.com/theverything/herdr-catppuccin/tree/01122d4ea579f4a63191911246d8b2929e609bd1
+
+The layout, tabs, chrome, status bar, and theme files adapt this project.
+Its upstream NOTICE credits the Herdr layout and mods, the Catppuccin
+palette and Zed port, the optional VS Code icon pack, and Lucide glyphs.
+The relevant attribution and license obligations are recorded below.
+The two cloned Files and Changes mods, the VS Code icon pack and its
+generated maps, and the copied Lucide/Feather glyph files are not included
+in Bastion. The original upstream NOTICE is available at the commit above.
+
+Herdr Desktop
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+https://github.com/herdrdev/herdr-app/tree/v0.1.12
+https://github.com/herdrdev/herdr-app/tree/v0.1.21
+
+The layout, tabs, chrome, and status bar descend from Herdr Desktop
+0.1.12 via Catppuccin for Herdr. The Spaces and Agents mods are based on
+Herdr Desktop 0.1.21. The JavaScript headers identify the adapted files.
+Community Edition modified derivative files:
+
+  - layouts/bastion-community.json: layout identifiers, community sidebar,
+    native panels, and full-width status row. An in-file notice is carried
+    in the brand block's supported props object.
+  - mods/bastion-community-spaces/main.js and mod.json: workspace styles,
+    local Git inspection, native machine controls, and community manifest.
+  - mods/bastion-community-agents/main.js and mod.json: agent cards, status
+    contrast, community preferences, and community manifest.
+  - mods/bastion-community-chrome/main.js and mod.json: branding, footer,
+    sidebar preferences, and community manifest.
+  - mods/bastion-community-tabs/main.js and mod.json: shipped glyphs,
+    current tab model, panel policy, and community manifest.
+  - mods/bastion-community-status/main.js and mod.json: shipped glyphs,
+    narrower labels, and community manifest.
+  - themes/bastion-community-latte.json: workspace, status, and Git
+    interface colours, a dedicated blocked-pill fill role
+    (bastion-community-blocked-pill), and stronger text contrast.
+  - themes/bastion-community-mocha-lavender.json: Lavender accent,
+    workspace colours, and Git and idle status colours.
+
+The two themes adapt the upstream flavour files themes/catppuccin-latte.json
+and themes/catppuccin-mocha.json of Catppuccin for Herdr at the commit above
+(the Mocha variant takes its Lavender accent and interface placement from a
+private personal build of the same upstream files). Each mod.json records its
+upstream source as cloned_from (mod name and Herdr version). The JavaScript
+files carry their own modification notices.
+
+For the JSON themes and manifests, Herdr 0.1.21 documents no notice field in
+either format (re-checked on 2026-12-14 against v0.1.21's mod guide,
+defaults/AGENTS.md: mod.json documents place, size, overlay, focusable,
+palette, and link_handlers, and themes/<name>.json fixes the field set to
+background, foreground, selection, cursor, ansi, and colors). Whether the
+formats accept unknown fields was not verified,
+so no attribution fields were added to them; the layout carries its notice in
+the supported block-props mechanism described above. Whether the per-file
+entries and these notices suffice for Apache-2.0 section 4(b) for the theme
+and manifest JSON files remains an open question before publication.
+
+Upstream licensing evidence was independently re-verified on 2026-12-14
+against the pinned sources: the Apache-2.0 LICENSE and NOTICE of Catppuccin
+for Herdr at the commit above (the NOTICE carries "Copyright 2026 Jeffrey
+Horn"), the Apache-2.0 LICENSE of Herdr Desktop at v0.1.21 and v0.1.12, and
+the MIT LICENSE files of catppuccin/palette at v1.8.0 and catppuccin/zed
+("Copyright (c) 2021 Catppuccin"). The Lucide (ISC) and Feather-derived
+(MIT) attributions follow the upstream NOTICE, which records that
+catppuccin-chrome adapts Herdr's workspace-chrome mod including its icons.
+
+Catppuccin palette and its Zed port
+Copyright (c) 2021 Catppuccin
+MIT License; see LICENSES/Catppuccin-MIT.txt.
+https://github.com/catppuccin/palette/tree/v1.8.0
+https://github.com/catppuccin/zed
+
+The two themes use Catppuccin palette colours and inherit the colour
+placement of the Catppuccin for Herdr adaptation of the Zed port.
+
+Runtime glyphs supplied by Herdr
+https://github.com/herdrdev/herdr-app/blob/v0.1.21/defaults/icons/LICENSES.md
+
+The layout references glyphs and program icons in the installed app.
+Herdr's notice identifies Lucide glyphs (ISC, copyright (c) 2026 Lucide
+Icons and Contributors) and Feather-derived glyphs (MIT, copyright (c)
+2013-present Cole Bemis). The app carries their license texts.
+
+Community Edition shield
+
+The implementation session created mods/bastion-community-chrome/shield.svg
+as two new SVG paths for a shield outline and a battlement. The personal
+shield artwork is not included. No individual authorship is asserted.
