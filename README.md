@@ -101,3 +101,7 @@ node tests/check-mod-behaviour.mjs  # Git decision tree, slow refresh, panel pol
 Switch to your previous layout before deleting `layouts/bastion-community.json`, the two `themes/bastion-community-*.json` files, and the five `mods/bastion-community-*` directories you copied. Leave shared Herdr settings and state files in place. If you selected a Bastion theme on another layout, change that layout’s theme before removing its file.
 
 See [RECIPE.md](RECIPE.md) for the layout and acceptance recipe, and [NOTICE](NOTICE) for source and licensing details.
+
+## Project case study
+
+[Engineering case study](https://github.com/Jontelicious/cybersecurity-portfolio/blob/main/projects/herdr-bastion.md) — development decisions, reported regression results, runtime verification and release limitations for v1.0.0.
